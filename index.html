@@ -1,0 +1,56 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>TaskFlow | Professional Dashboard</title>
+    <!-- Google Fonts -->
+    <link href="https://googleapis.com" rel="stylesheet">
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <div class="dashboard">
+        <!-- Sidebar: Navigation aur Filters -->
+        <aside class="sidebar">
+            <h2 class="logo">TaskFlow</h2>
+            <nav>
+                <ul>
+                    <li class="active">All Tasks</li>
+                    <li>Completed</li>
+                    <li>Important</li>
+                </ul>
+            </nav>
+            <div class="stats">
+                <p>Done: <span id="done-count">0</span></p>
+            </div>
+        </aside>
+
+        <!-- Main Content: Task List -->
+        <main class="main-content">
+            <header>
+                <h1>Welcome Back!</h1>
+                <div class="add-task-box">
+                    <input type="text" id="task-input" placeholder="Add a new task...">
+                    <button id="add-btn">+</button>
+                </div>
+            </header>
+
+            <section class="task-list-container">
+                <ul id="task-list">
+                    <!-- Tasks yahan JavaScript se add honge -->
+                    <li class="task-item">
+                        <span>Sample Task: Build Portfolio</span>
+                        <div class="actions">
+                            <button class="done-btn">✓</button>
+                            <button class="delete-btn">×</button>
+                        </div>
+                    </li>
+                </ul>
+            </section>
+        </main>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
